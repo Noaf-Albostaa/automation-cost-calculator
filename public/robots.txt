@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cost.manasadigital.com/sitemap.xml
